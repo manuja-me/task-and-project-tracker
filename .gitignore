@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+dist/
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Test / Coverage
+coverage/
+playwright-report/
+test-results/
+
+# Internal AI handoff
+ANTIGRAVITY_HANDOFF.md
+
+# Local team handbook (distributed separately)
+team-handbook/
