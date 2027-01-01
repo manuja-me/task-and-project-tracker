@@ -29,6 +29,7 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     "corsheaders",
     "rest_framework",
+    "tracker",
 ]
 
 MIDDLEWARE = [
@@ -99,6 +100,9 @@ REST_FRAMEWORK = {
     "DEFAULT_RENDERER_CLASSES": [
         "rest_framework.renderers.JSONRenderer",
     ],
+    "EXCEPTION_HANDLER": "tracker.api.exceptions.custom_exception_handler",
+    "DEFAULT_PAGINATION_CLASS": "tracker.api.pagination.StandardPagination",
+    "PAGE_SIZE": 20,
 }
 
 CORS_ALLOWED_ORIGINS = [
